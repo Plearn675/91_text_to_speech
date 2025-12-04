@@ -1,8 +1,40 @@
-Project:
-Using what you've learnt about HTTP requests, APIs and Python scripting, create a program that can convert PDF files to speech. 
+# 91_text_to_speech
 
-examples: 
-https://cloud.google.com/text-to-speech/docs/basics?hl=pt-br 
-https://www.ispeech.org/api/#introduction 
-https://aws.amazon.com/pt/polly/
+Convert any PDF file into speech using Python.  
+This project uses **offline Text-To-Speech** through the `pyttsx3` library, so no API key or internet connection is required.
 
+---
+
+## ✨ Features
+- Extract text from PDF files
+- Convert text to speech offline
+- Save audio output as MP3
+- Works on Windows, macOS and Linux
+- No API keys, no authentication, no rate limits
+
+---
+
+## 🗂 Project Structure
+
+91_text_to_speech/
+│
+├── src/
+│ ├── main.py
+│ ├── pdf_reader.py
+│ └── tts_api.py
+│
+├── samples/
+│ └── example.pdf
+│
+├── requirements.txt
+└── README.md
+
+
+---
+
+## ⚙️ Installation
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
